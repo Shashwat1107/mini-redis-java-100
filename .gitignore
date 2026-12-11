@@ -1,3 +1,9 @@
+target/
+dump.mrdb
+dump.mrdb.tmp
+.idea/
+*.iml
+.vscode/
 # Compiled class file
 *.class
 
